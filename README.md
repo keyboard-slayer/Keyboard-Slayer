@@ -23,11 +23,3 @@ I build and experiment with systems software and developer tools, from microkern
 **Most of my recent work lives on [Codeberg →](https://codeberg.org/keyb)**
 
 <br>
-
-<p align="center">
-  <b>Open to software development opportunities</b><br>
-  <sub>Systems · Developer tools · Hardware-facing software</sub><br><br>
-  <a href="https://www.linkedin.com/in/jordandalcq/">Let's talk on LinkedIn ↗</a>
-</p>
-
-<br>
