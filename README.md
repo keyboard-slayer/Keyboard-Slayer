@@ -1,7 +1,5 @@
 <br>
 
-<h1 align="center">keyb<span></h1>
-
 <p align="center">
   Systems programming &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Open source
   <br>
